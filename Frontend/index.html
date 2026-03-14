@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>SecureCheck | Phishing Detection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAVBAR -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+🔐 SecureCheck 
+</div>
+
+<ul class="nav-links">
+<li><a href="#scanner">Scanner</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#cybercrime">Cybercrime</a></li>
+<li><a href="#protection">Safety Tips</a></li>
+<li><a href="#report">Report Fraud</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<h1>SecureCheck – AI Phishing Detection</h1>
+
+<p>
+Detect phishing links and suspicious messages instantly while learning
+how to stay safe from cybercrime.
+</p>
+
+<a href="#scanner" class="hero-btn">Start Scanning</a>
+
+</section>
+
+
+<!-- SCANNER SECTION -->
+
+<section id="scanner">
+
+<div class="scanner-box">
+
+<h2>🛡 AI Phishing Detection</h2>
+<p>Detect malicious links and suspicious messages instantly.</p>
+
+<p id="scanCount">Total scans: 0</p>
+
+<input type="text" id="inputText" placeholder="Paste URL or message">
+
+<button onclick="checkPhishing()" class="scan-btn">Scan Now</button>
+<div id="loading" class="loading" style="display:none;">Scanning...</div>
+
+<div id="result"></div>
+
+<p id="riskText">Risk Score: 0%</p>
+
+<div class="risk-bar">
+<div id="riskFill"></div>
+</div>
+<div id="analysis" class="analysis-box"></div>
+<button onclick="downloadReport()" class="report-btn">
+Download Report
+</button>
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section id="features" class="features">
+
+<h2>Features</h2>
+
+<div class="feature-grid">
+
+<div class="card">
+<h3>🔎 URL Scanner</h3>
+<p>Detect phishing links instantly.</p>
+</div>
+
+<div class="card">
+<h3>🌐 Fake Domain Detection</h3>
+<p>Detect look-alike domains like g00gle.com</p>
+</div>
+
+<div class="card">
+<h3>🛡 Security Analysis</h3>
+<p>Analyze suspicious keywords and patterns.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CYBERCRIME -->
+
+<section id="cybercrime" class="info-section">
+
+<h2>Common Cybercrimes</h2>
+
+<div class="info-grid">
+
+<div class="info-card">
+<h3>🎣 Phishing</h3>
+<p>Attackers send fake emails or messages pretending to be trusted companies to steal passwords.</p>
+</div>
+
+<div class="info-card">
+<h3>💳 Online Payment Fraud</h3>
+<p>Fraudsters trick users into making payments through fake websites or scam links.</p>
+</div>
+
+<div class="info-card">
+<h3>🪪 Identity Theft</h3>
+<p>Criminals steal personal information such as Aadhaar numbers, passwords, or credit card details.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROTECTION -->
+
+<section id="protection" class="info-section">
+
+<h2>How to Protect Yourself Online</h2>
+<ul class="safety-tips">
+<li>✔ Always check the website URL before entering passwords.</li>
+<li>✔ Avoid clicking suspicious links from unknown emails.</li>
+<li>✔ Enable two-factor authentication (2FA).</li>
+<li>✔ Never share OTP, passwords, or banking details.</li>
+<li>✔ Use strong and unique passwords.</li>
+</ul>
+</section>
+
+<!-- Risk Score -->
+
+
+</section>
+<!-- Scan History -->
+
+<ul id="historyList"></ul>
+
+</div>
+
+</section>
+
+<!-- REPORT CYBER FRAUD -->
+
+<section id="report" class="info-section">
+
+<h2>What To Do If You Face Cyber Fraud</h2>
+
+<p>
+If you become a victim of cybercrime, immediately report it to the
+official cybercrime portal.
+</p>
+
+<p>
+India Cyber Crime Helpline: <strong>1930</strong>
+</p>
+
+<p>
+Official Website:
+<a href="https://cybercrime.gov.in" target="_blank">
+https://cybercrime.gov.in
+</a>
+</p>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about-section">
+<h2>About SecureCheck</h2>
+<p>
+SecureCheck is an AI-powered phishing detection tool designed to identify malicious URLs and scam messages using intelligent analysis. This project demonstrates how cybersecurity and AI can work together to protect users online.
+</p>
+</section>
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 SecureCheck AI Security</p>
+<p>Cybersecurity Awareness & Phishing Detection Tool</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
